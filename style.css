@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&display=swap');
+
+.main{
+  font-family: "Bree Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+/* photo gallery */
+.lightbox-center {
+  height: calc(var(--vh, 1vh) * 100);
+}
+
